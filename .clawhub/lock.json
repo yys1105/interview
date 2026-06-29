@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "skills": {
+    "resume": {
+      "version": "1.0.0",
+      "installedAt": 1780288925388
+    },
+    "clawcv": {
+      "version": "1.1.0",
+      "installedAt": 1780288941865
+    },
+    "career-compass": {
+      "version": "1.0.0",
+      "installedAt": 1780289136488
+    },
+    "interview-simulator": {
+      "version": "1.0.0",
+      "installedAt": 1780289149426
+    },
+    "ai-interview-simulator-candaigo": {
+      "version": "1.0.2",
+      "installedAt": 1780289167669
+    },
+    "resume-interview-generator": {
+      "version": "1.0.0",
+      "installedAt": 1780289199598
+    },
+    "interview": {
+      "version": "3.0.0",
+      "installedAt": 1780289218810
+    },
+    "pincaimao-mock-interview": {
+      "version": "1.0.1",
+      "installedAt": 1780291374807
+    }
+  }
+}

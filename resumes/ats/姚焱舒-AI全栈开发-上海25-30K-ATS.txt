@@ -1,0 +1,65 @@
+姚焱舒
+Target Role: AI平台 / Agent全栈开发
+Target City: 上海
+Expected Salary: 25-30K
+Phone: 18306133926
+Email: yanshu_yao_1993@163.com
+Location: 苏州
+
+Summary
+- 9 年 Web 工程经验，具备 React/TypeScript 前端架构与 Python FastAPI 后端服务经验，可交付端到端 AI 应用。
+- AI 平台方向经验包括 FastAPI、Redis、MCP 协议、MCP Server 管理、Agent 工具调用鉴权、API Key 安全体系、动态 UI Runtime 和多层安全隔离。
+- 适合上海 AI 平台、Agent 平台、AI 应用全栈、企业级 AI 工具链开发岗位。
+
+Skills
+Key Skills: AI Agent, MCP 协议, FastAPI, Python, Redis, OpenAI SDK, React 18, TypeScript, Redux Toolkit, RTK Query, Pydantic, httpx, asyncio, Jest, Vitest
+Frontend: React 18, TypeScript, JavaScript, Redux Toolkit, RTK Query, Vue, Ant Design, ElementUI, Webpack 5, ECharts, 小程序
+Backend: Python, FastAPI, Redis, Node.js, Pydantic, httpx, asyncio, Uvicorn
+AI: MCP 协议, AI Agent 工具链, OpenAI SDK, Prompt Engineering, SSE, 异步轮询, Generative UI
+Security: API Key, AES-256-GCM, HMAC-SHA256, JWT, hmac.compare_digest, iframe sandbox, postMessage origin 白名单
+Quality: Jest, Vitest, @testing-library, CI/CD, 多环境构建, GitHub Copilot, Cursor, Claude Code, Codex
+
+Experience
+上海万得信息技术股份有限公司
+前台开发/Web, OSC-数据质量-技术部 | 苏州 | 2022.03 - 2026.05
+- 主导 Woodpecker 质检管理系统从 2022.03 持续建设与迭代，覆盖 SQL/Python 版权校验、投诉追踪、算法比对、权限管理、培训考核等 70+ 业务模块。
+- 设计动态 Store 自动注册、85 个 RTK Query API 扫描注入、权限驱动路由、KeepAlive 标签页、多层 API 拦截器与 CI/CD 多环境构建，支撑大型 React 后台长期演进。
+- 参与 Wind.QC.AI.Service AI 质检中台建设，基于 FastAPI、Redis、MCP 协议落地 API Key 安全体系、声明式权限管控、MCP Server 动态加载与热重载、工具调用鉴权。
+- 独立设计 GenerativeUI 动态 UI Runtime，基于 MCP + iframe sandbox 定义消息通信协议，让 AI Agent 从返回文本升级为返回可交互界面。
+
+科天智慧云（广州）科技信息有限公司
+Web 前端开发 | 苏州 | 2018.11 - 2022.03
+- 负责智能客服 IM、CRM、知识库等企业级 SaaS 系统前端开发，使用 Vue 重构访客端并解决性能瓶颈，参与坐席端在线沟通、机器人接待、人工转接、质检等业务链路。
+- 基于 umi、React、Ant Design 搭建 CRM 后台，落地自定义字段、分配规则引擎、自研电话条集成；开发知识库系统并沉淀公共组件。
+
+爱蜂巢（苏州）/ 苏州必答网络
+Web 前端开发 | 苏州 | 2017.06 - 2018.11
+- 独立负责 App 与业务系统前端模块需求分析、页面开发、接口联调和上线交付，积累从 0 到 1 交付业务功能的完整经验。
+
+Projects
+Wind.QC.AI.Service - 万得 AI 质检中台 | 2025 - 2026
+Tech Stack: Python 3, FastAPI, MCP, Redis, httpx, AES-256-GCM, Pydantic
+- 从零设计 API Key 生命周期管理，包含 sk-qc.{KeyID}.{Secret} 格式、AES-256-GCM 加密、HMAC-SHA256 哈希、pepper 盐、hmac.compare_digest 防时序攻击。
+- 设计 @access_api 声明式权限体系，启动时自动扫描构建 PermissionRegistry，支持 AND/OR 权限组合与 Redis HIT/MISS 双缓存防穿透。
+- 参与 McpServerManager 动态 importlib 加载与热重载流程，实现数据库下载代码、卸载旧版、加载新版、工具调用鉴权等能力。
+- 使用 Uvicorn、httpx 异步客户端、Redis 连接池、asyncio.create_task 实现异步任务与轮询处理链路。
+
+GenerativeUI - Dynamic UI MCP Server | 2026.05
+Tech Stack: React 18, TypeScript, Vite, MCP, iframe sandbox, Vitest
+- 独立完成约 2,200 行代码与 41 个测试用例，定义 host_ready、tool_result、ui_action 三类消息通信协议。
+- 基于 useReducer 设计 Runtime 生命周期状态机，覆盖 idle、waiting、rendering、error 状态，保证状态流转可测试。
+- 设计三层安全隔离机制：postMessage origin 白名单、字段白名单、组件白名单渲染，并覆盖超时、坏 Schema、非法来源、组件崩溃等异常兜底。
+
+Woodpecker（啄木鸟）质检管理系统 | 2022.03 - 2026.05
+Tech Stack: React 18, Redux Toolkit, RTK Query, Webpack 5, ECharts, Jest, CI/CD
+- 从 0 到 1 主导万得内部 QC 前端管理系统，覆盖 SQL/Python 版权校验、投诉追踪、算法比对、权限管理、培训考核等 70+ 模块。
+- 通过 require.context 自动扫描并注册 85 个 RTK Query API，减少手动注册成本；实现权限驱动动态路由和 KeepAlive 标签页保活。
+- 建设认证失效全局拦截、菜单层级自动解析、IndexedDB 开发环境请求监控与导出；累计参与 636 commits、223 PRs。
+- 在功能开发、Bug 定位、修复方案、测试补充、代码重构中使用 AI 辅助研发，人负责技术判断、边界确认和 Review。
+
+workout-script - 工单自动化同步
+Tech Stack: Tampermonkey, Vite, Cron
+- 使用 Vite + vite-plugin-monkey 建设现代油猴开发流程，手写任务队列与 CronJob 双流程调度，支持 Gitea CI 构建、部署和用户自动更新。
+
+Education
+徐州工程学院 | 计算机科学与技术 | 本科 | 2013 - 2017
